@@ -1,4 +1,4 @@
-# MODULE9_GARCES_REIGH_ANGELO_GRAPHTRAVERSAL
+# MODULE9_GARCES_TEBERIO_GRAPHTRAVERSAL
 
 Assumed graph (Part 1 wasn't in the PDF): 10 vertices, edges 0-1, 0-2, 1-3, 1-4, 2-5, 2-6, 3-7, 4-7, 8-9. Swap in your own edges in main() if your Part 1 differs.
 
