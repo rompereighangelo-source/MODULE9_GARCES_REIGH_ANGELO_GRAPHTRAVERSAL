@@ -1,0 +1,24 @@
+Test A - adjacency list
+0: [1, 2]
+1: [0, 3, 4]
+2: [0, 5, 6]
+3: [1, 7]
+4: [1, 7]
+5: [2]
+6: [2]
+7: [3, 4]
+8: [9]
+9: [8]
+
+Recursive DFS from 0: [0, 1, 3, 7, 4, 2, 5, 6]
+Iterative DFS from 0: [0, 1, 3, 7, 4, 2, 5, 6]
+
+BFS order from 0: [0, 1, 2, 3, 4, 5, 6, 7]
+distance: [0, 1, 1, 2, 2, 2, 2, 3, -1, -1]
+parent:   [-1, 0, 0, 1, 1, 2, 2, 3, -1, -1]
+Shortest path 0 -> 7: [0, 1, 3, 7]
+Shortest path 0 -> 9: None
+
+Connected components: 2
+Bipartite? True
+Triangle bipartite? False
